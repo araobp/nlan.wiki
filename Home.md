@@ -1,4 +1,14 @@
-#Links
+##Why I started using Golang
+
+I enjoyed programming Java 20 years ago on Slackware Linux. Those days Java was quite simple, easy to learn and it gave me a lot of fun including Java RMI and AWT. I restarted programming Java last year and found that Java was rather difficult to learn. Maven was also very difficult (dependency hell), and Java 8... 
+
+I studied Scala expecting that it would give me more fun than Java and its Actor model (light-weight thread) was very interesting. But the reality was that Scala was much more difficult than Java, and the interpreter was very slow...
+
+I prefer Python than Java, since Python is something like Java 20 years ago. But the problem is its performance and GIL. I used Tornado for some projects for better performance, and I even bought a book to learn Cython... Did I need to use C lang again with Python for better performance???
+
+Lately I came across Go lang and I think it is the answer.
+
+##Links
 
 ##OpenConfig is just for modeling network
 
