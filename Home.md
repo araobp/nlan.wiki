@@ -8,6 +8,8 @@ I prefer Python than Java, since Python is something like Java 20 years ago. But
 
 Lately I came across Go lang and I think it is the answer.
 
+Of course, Java is good for an application that requires an object-oriented language.
+
 ##Links
 
 ##OpenConfig is just for modeling network
