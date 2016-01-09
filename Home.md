@@ -10,6 +10,8 @@ Lately I came across Go lang and I think it is the answer.
 
 Of course, Java is good for applications that requires an object-oriented language.
 
+And I still use Tornado/Python for small PCs.
+
 ##Links
 
 ##OpenConfig is just for modeling network
